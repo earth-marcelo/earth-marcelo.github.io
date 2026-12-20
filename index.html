@@ -4,6 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Marcelo Carvalho — Geophysicist & Data Scientist</title>
+<meta name="description" content="Marcelo Carvalho — geophysicist with 25+ years of experience in seismic, gravimetric and electromagnetic data, applying Python, machine learning and geospatial analysis to Earth science problems.">
+<meta property="og:title" content="Marcelo Carvalho — Geophysicist & Data Scientist">
+<meta property="og:description" content="25+ years reading the Earth's data. Python, machine learning and geospatial analysis applied to Earth science.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://earth-marcelo.com/">
+<meta property="og:image" content="https://earth-marcelo.com/profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@300;400&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
 <style>
@@ -314,6 +320,8 @@ footer span { color: var(--accent); }
 .hero-text > *:nth-child(4) { animation-delay: 0.4s; }
 .hero-text > *:nth-child(5) { animation-delay: 0.5s; }
 .avatar-wrap { animation: up 0.65s 0.3s ease both; }
+/* the fade-in above ends at opacity 1 and was overriding the wave's 0.12 */
+.hero-text > .wave-deco { animation: none; }
 
 @media (max-width: 640px) {
   .hero-inner { grid-template-columns: 1fr; }
@@ -389,7 +397,7 @@ footer span { color: var(--accent); }
 
       <div class="avatar-wrap">
         <div class="avatar-ring">
-          <img src="profile.png" alt="Marcelo Carvalho">
+          <img src="profile.jpg" alt="Marcelo Carvalho" width="400" height="600">
         </div>
         <div class="avatar-dot"></div>
       </div>
@@ -413,7 +421,7 @@ footer span { color: var(--accent); }
           This isn't a career change, it's an <strong>evolution</strong>. The analytical thinking, uncertainty quantification, and high-dimensional data interpretation I've practised for decades are exactly what data science demands.
         </p>
         <p>
-          Currently building expertise in <strong>Python, machine learning, and geospatial data visualisation</strong> — bridging the gap between Earth science and modern data-driven workflows.
+          Today I work with <strong>Python, machine learning, and geospatial data visualisation</strong>, bringing Earth science into modern data-driven workflows.
         </p>
         <div class="skills-wrap">
           <span class="pill pill-g">Python</span>
@@ -564,7 +572,8 @@ footer span { color: var(--accent); }
 
 <footer>
   <div class="wrap">
-    <p>© 2025 <span>Marcelo Carvalho</span> · earth-marcelo.com</p>
+    <p>© <span id="year" style="color:inherit">2026</span> <span>Marcelo Carvalho</span> · earth-marcelo.com</p>
+    <script>try { document.getElementById('year').textContent = new Date().getFullYear(); } catch (e) {}</script>
   </div>
 </footer>
 
